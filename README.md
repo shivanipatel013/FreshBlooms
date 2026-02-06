@@ -27,6 +27,13 @@ The website showcases different types of flowers, floral arrangements, and gift 
 
 ---
 
+## 🚀 Live Demo
+
+🔗 *Live Project:*  
+👉 https://shivanipatel013.github.io/FreshBlooms/
+
+---
+
 ## 📱 Responsiveness
 
 The website is fully responsive and works smoothly on:
